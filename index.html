@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Báo Tường Xuân 12D5 - 2026</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Quicksand:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --tet-red: #cc0000;
+            --tet-gold: #ffcc00;
+            --paper-bg: #fffcf2;
+            --wood-brown: #5d4037;
+        }
+
+        body {
+            background: #800000;
+            background-image: radial-gradient(#a30000 20%, transparent 20%), radial-gradient(#a30000 20%, transparent 20%);
+            background-size: 40px 40px;
+            background-position: 0 0, 20px 20px;
+            font-family: 'Quicksand', sans-serif;
+            margin: 0; padding: 20px;
+        }
+
+        .bao-tuong {
+            background-color: var(--paper-bg);
+            width: 95%; max-width: 1100px;
+            margin: 0 auto;
+            border: 15px solid var(--wood-brown);
+            outline: 5px solid var(--tet-gold);
+            padding: 40px;
+            position: relative;
+            box-shadow: 0 0 50px rgba(0,0,0,0.5);
+            box-sizing: border-box;
+        }
+
+        .header {
+            text-align: center;
+            border-bottom: 5px double var(--tet-red);
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+        }
+
+        .header h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 4rem;
+            color: var(--tet-red); margin: 0;
+            text-shadow: 2px 2px var(--tet-gold);
+        }
+
+        .main-content {
+            display: grid;
+            grid-template-columns: 320px 1fr;
+            gap: 30px;
+        }
+
+        .section-box {
+            background: white;
+            border: 2px solid var(--tet-red);
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 25px;
+            position: relative;
+            box-shadow: 4px 4px 0px var(--tet-gold);
+        }
+
+        .section-title {
+            position: absolute;
+            top: -15px; left: 20px;
+            background: var(--tet-red);
+            color: white; padding: 3px 20px;
+            border-radius: 50px; font-weight: bold;
+        }
+
+        /* --- PHẦN TKB CÓ CÂU ĐỐI --- */
+        .tkb-container-v2 {
+            display: flex;
+            align-items: stretch;
+            gap: 15px;
+            justify-content: center;
+            margin-top: 10px;
+        }
+
+        .cau-doi {
+            background: var(--tet-red);
+            color: var(--tet-gold);
+            width: 35px;
+            padding: 20px 5px;
+            writing-mode: vertical-rl;
+            text-orientation: upright;
+            border: 2px solid var(--tet-gold);
+            font-family: 'Dancing Script', cursive;
+            font-size: 1.1rem;
+            font-weight: bold;
+            border-radius: 5px;
+            box-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+            display: flex; align-items: center;
+        }
+
+        .tkb-main-table {
+            flex: 1;
+            background: #fffcf0;
+            border: 2px solid #e67e22;
+            border-radius: 8px;
+            padding: 10px;
+            position: relative;
+        }
+
+        .tkb-decor { position: absolute; font-size: 25px; opacity: 0.8; z-index: 1; }
+        .d-lantern { top: -10px; right: 10px; animation: swing 3s infinite; }
+        .d-flower { bottom: -5px; left: -5px; }
+
+        table {
+            width: 100%; border-collapse: collapse; font-size: 0.85rem;
+        }
+
+        th {
+            background: linear-gradient(to bottom, #ff5f6d, #ffc371);
+            color: white; padding: 10px; border: 1px solid #ddd;
+        }
+
+        td { border: 1px solid #ffe0b2; padding: 8px; text-align: center; }
+        .period-col { background-color: #fff3e0; font-weight: bold; }
+
+        /* Hiệu ứng hoa rơi */
+        .petal { position: fixed; top: -10%; z-index: 9999; animation: fall linear infinite; }
+        @keyframes fall { to { transform: translateY(110vh) rotate(360deg); } }
+        @keyframes swing { 0%, 100% { transform: rotate(-10deg); } 50% { transform: rotate(10deg); } }
+
+        @media (max-width: 900px) {
+            .main-content { grid-template-columns: 1fr; }
+            .cau-doi { display: none; } /* Ẩn câu đối trên mobile để tránh chật */
+        }
+    </style>
+</head>
+<body>
+
+    <script>
+            petal.classList.add('petal');
+            petal.style.left = Math.random() * 100 + 'vw';
+            petal.style.animationDuration = Math.random() * 3 + 3 + 's';
+            document.body.appendChild(petal);
+            setTimeout(() => { petal.remove(); }, 6000);
+        }
+        setInterval(createPetal, 400);
+    </script>
+
+    <div class="bao-tuong">
+        <div class="header">
+            <h1>Số Đặc Biệt: Xuân 12D5</h1>
+            <p style="color: var(--tet-red); font-weight: bold;">Chào Xuân Bính Ngọ - 2026</p>
+        </div>
+
+        <div class="main-content">
+            <div class="left-col">
+                <div class="section-box">
+                    <span class="section-title">CHỦ NHÂN</span>
+                    <p><strong>Hoàng Thị Quỳnh Như</strong></p>
+                    <p>Lớp: 12D5 | Sở thích: Làm bánh 🥐</p>
+                </div>
+
+                <div class="section-box">
+                    <span class="section-title">VĂN THƠ</span>
+                    <p<p style="font-family: 'Dancing Script'; font-size: 1.4rem; text-align: center; line-height: 1.6;">
+    "Năm cuối cấp, xuân về trong hối hả<br>
+    Chút nắng vàng sưởi ấm những ước mơ<br>
+    12D5 chẳng ngại chi vất vả<br>
+    Chép hóa rồng, bảng đỏ đã đợi chờ!"
+</p>
+
+                <div class="section-box">
+                    <span class="section-title">LỜI CHÚC</span>
+                    <input type="text" placeholder="Tên bạn..." style="width:100%; margin-bottom:10px; padding:5px;">
+                    <textarea rows="2" placeholder="Chúc D5 điều gì nào..." style="width:100%; padding:5px;"></textarea>
+                    <button style="width:100%; background:var(--tet-red); color:white; border:none; padding:10px; cursor:pointer; font-weight:bold; margin-top:5px;">KHAI BÚT 🧧</button>
+                </div>
+            </div>
+
+            <div class="right-col">
+                <div class="section-box" style="background: #fffdf5;">
+                    <span class="section-title">THỜI KHÓA BIỂU TẾT</span>
+                    
+                    <div class="tkb-container-v2">
+                        <div class="cau-doi">MÀI KINH NẤU SỬ ĐỢI KHOA THI</div>
+
+                        <div class="tkb-main-table">
+                            <div class="tkb-decor d-lantern">🏮</div>
+                            <div class="tkb-decor d-flower">🌸</div>
+                            
+                            <h3 style="text-align: center; margin-top: 0; color: #d35400;">Lịch Học 12D5</h3>
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th></th><th>T2</th><th>T3</th><th>T4</th><th>T5</th><th>T6</th><th>T7</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr><td class="period-col">1</td><td>HĐTN</td><td>Tin</td><td>Văn</td><td>Toán</td><td>KTPL</td><td>Địa</td></tr>
+                                    <tr><td class="period-col">2</td><td>LSĐP</td><td>Tin</td><td>Văn</td><td>Toán</td><td>KTPL</td><td>Địa</td></tr>
+                                    <tr><td class="period-col">3</td><td>Sử</td><td>Anh</td><td>TD</td><td>Anh</td><td>Sử</td><td>Văn</td></tr>
+                                    <tr><td class="period-col">4</td><td>Hóa</td><td>Toán</td><td>Toán</td><td>Anh</td><td>Văn</td><td>TD</td></tr>
+                                    <tr><td class="period-col">5</td><td>Hóa</td><td>Toán</td><td>Toán</td><td>Văn</td><td>Văn</td><td>HĐTN</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <div class="cau-doi">XUÂN TỚI VINH QUY BÁI TỔ ĐƯỜNG</div>
+                    </div>
+                    <p style="text-align:center; font-style:italic; font-size:0.8rem; margin-top:10px; color:#d32f2f;">Chúc tập thể 12D5 Cá Chép Hóa Rồng!</p>
+                </div>
+            </div>
+        </div>
+
+        <footer style="text-align: center; border-top: 2px dashed var(--tet-red); margin-top: 20px; padding-top: 15px;">
+            <b>🎋 12D5 - Đã học là phải chất, đã chơi là phải nhất! 🎋</b>
+        </footer>
+    </div>
+
+</body>
+</html>
